@@ -1,0 +1,4 @@
+﻿model,size_mib,bpw,generation_tps_mean,ppl,ppl_std,decimal_correct
+cmp_q4_0,1732.72,4.7101,11.43,19.7384,5.7615,2/3
+cmp_q4km,1834.82,4.9876,11.23,19.4080,5.5829,2/3
+cmp_custom,1936.91,5.2652,10.53,18.7701,5.4349,2/3

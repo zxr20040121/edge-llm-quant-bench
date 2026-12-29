@@ -1,0 +1,5 @@
+﻿scenario,kv_cache_quantized,generation_tps
+short,no,10.8
+short,yes_q8_0,10.6
+long_8192,no,10.1
+long_8192,yes_q8_0,8.0

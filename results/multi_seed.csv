@@ -1,0 +1,10 @@
+﻿model,seed,correct,generation_tps
+cmp_q4_0,1,0,10.9
+cmp_q4_0,42,1,11.6
+cmp_q4_0,123,1,11.8
+cmp_q4km,1,1,11.3
+cmp_q4km,42,1,11.4
+cmp_q4km,123,0,11.0
+cmp_custom,1,1,10.8
+cmp_custom,42,0,10.1
+cmp_custom,123,1,10.7

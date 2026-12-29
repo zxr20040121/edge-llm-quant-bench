@@ -1,0 +1,6 @@
+models/
+*.gguf
+*.exe
+*.log
+*.tmp
+ppl.txt
